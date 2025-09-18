@@ -1,6 +1,5 @@
 import React, { useState } from 'react'
 import './Login.css';
-import logo from '../../assets/logo.png'
 import { login, signup } from '../../firebase';
 import netflix_spinner from '../../assets/netflix_spinner.gif'
 
@@ -29,7 +28,7 @@ const Login = () => {
       <img src={netflix_spinner} alt="" />
     </div>:
     <div className='login'>
-      <img className='logo-signIn' src={logo} alt="" />
+      <h1>MAXFLIX</h1>
       <div className='login-form'>
         <h1>{signState}</h1>
         <form >
@@ -49,7 +48,7 @@ const Login = () => {
         </form>
         <div className='form-switch'>
           {signState==="Sign In"?
-          <p>New to Netflix? <span onClick={()=>{setSignState("Sign Up")}}>Sign Up Now</span></p>
+          <p>New to Maxflix? <span onClick={()=>{setSignState("Sign Up")}}>Sign Up Now</span></p>
           :<p>Already have account? <span onClick={()=>{setSignState("Sign In")}}>Sign In Now</span></p>
           }
           
